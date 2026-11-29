@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Заголовок и описание для поисковиков (вместо звезд GitHub) -->
+    <title>Христианский Портал — Православный миссионерский проект</title>
+    <meta name="description" content="Православный миссионерский проект. Слово Божие, духовное просвещение, ответы о вере и путь ко Христу.">
+    <meta name="keywords" content="православие, христианский портал, миссионерский проект, вера, Евангелие">
+
+    <style>
+        :root {
+            --bg-color: #fbf9f5;
+            --card-bg: #ffffff;
+            --primary: #7a2021; /* Благородный бордовый */
+            --accent: #b8860b;  /* Приглушенное золото */
+            --text-main: #2c2825;
+            --text-muted: #5f5954;
+            --border: #e6dfd5;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(180deg, #ffffff 0%, #f5efe6 100%);
+            border-bottom: 2px solid var(--accent);
+            text-align: center;
+            padding: 50px 20px 40px;
+        }
+
+        .cross {
+            font-size: 32px;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-weight: normal;
+            letter-spacing: 0.5px;
+        }
+
+        header p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0 auto;
+            font-style: italic;
+        }
+
+        main {
+            max-width: 860px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 35px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+            font-weight: normal;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        .quote {
+            background-color: #f8f4ec;
+            border-left: 4px solid var(--accent);
+            padding: 20px 25px;
+            margin: 25px 0;
+            font-style: italic;
+            color: #3a342e;
+        }
+
+        .quote span {
+            display: block;
+            margin-top: 8px;
+            font-style: normal;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .section-item {
+            background: #fdfbf7;
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 6px;
+        }
+
+        .section-item h3 {
+            color: var(--primary);
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+        }
+
+        .section-item p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border);
+            margin-top: 50px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.7rem; }
+            .card { padding: 25px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span class="cross">☦</span>
+        <h1>Христианский Портал</h1>
+        <p>Православный миссионерский проект. Слово Истины, свет Евангелия и духовная поддержка для каждого ищущего Бога.</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>О проекте и цель создания</h2>
+            <p>Добро пожаловать на наш православный миссионерский ресурс. Этот портал создан с благой целью — свидетельствовать о Христе Распятом и Воскресшем, делиться светом православной веры и помогать людям находить ответы на главные духовные вопросы жизни.</p>
+            <p>В современном мире человеку бывает непросто разобраться в духовных поисках. Наша задача — простым, ясным и сердечным языком рассказывать об основах Православия, Священном Писании, молитве и жизни Церкви.</p>
+
+            <div class="quote">
+                «Итак идите, научите все народы, крестя их во имя Отца и Сына и Святаго Духа, уча их соблюдать всё, что Я повелел вам; и се, Я с вами во все дни до скончания века. Аминь.»
+                <span>— Евангелие от Матфея 28:19–20</span>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Основные направления</h2>
+            <div class="sections-grid">
+                <div class="section-item">
+                    <h3>Основы веры</h3>
+                    <p>Знакомство с Православием, Символом веры, Таинствами Церкви и духовным смыслом христианской жизни.</p>
+                </div>
+                <div class="section-item">
+                    <h3>Священное Писание</h3>
+                    <p>Чтение и понимание Евангелия, наставления святых отцов и живое слово для укрепления души.</p>
+                </div>
+                <div class="section-item">
+                    <h3>Миссия и свидетельство</h3>
+                    <p>Просветительские материалы, ответы на частые вопросы о Церкви и помощь тем, кто делает первые шаги к храму.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Христианский Портал &copy; 2026. Во славу Божию.</p>
+    </footer>
+
+</body>
+</html>
